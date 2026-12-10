@@ -67,6 +67,10 @@ Semua fitur gratis dan tidak ada masa coba. Sejak 4.2 kode lisensi berbayar dan 
 Kalau suka, kasih bintang di repositori ini sudah cukup. Kalau mau ikut dukung, ada menu *Dukung pengembang*
 di klik kanan strip.
 
+## Baru di 4.3.2
+
+- Di Omarchy, bilah judul tambahan pada strip dan jendela EdgeNotes kini disembunyikan. Setelah memperbarui instalasi lama, jalankan `edgenotes --install-shortcuts` untuk memperbarui aturan Hyprland.
+
 ## Baru di 4.3.1
 - **Tema gelap lebih bersih.** Warna kartu lebih dalam (tidak cokelat butek lagi), plus aksen pastel tipis di jendela catatan.
 - **Checklist digambar sendiri.** Dulu ☑ sering tampil sebagai emoji biru. Sekarang kotaknya seragam di semua distro, kursor jadi pointer, area klik lebih lebar, ada animasi hover dan saat dicentang, dan item yang selesai diredupkan.

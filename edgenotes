@@ -31,7 +31,7 @@ import time
 import uuid
 
 APP_ID = "io.github.edgenotes.EdgeNotes"
-VERSION = "4.3.1"
+VERSION = "4.3.2"
 DEBUG = bool(os.environ.get("EDGENOTES_DEBUG"))
 
 # ---- bahasa: teks sumber berbahasa Indonesia, default tampil bahasa Inggris ----
